@@ -1,0 +1,1348 @@
+<div class="app gangs">
+    <div class="bg-gangs" style="
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(#120048eb, #0e0085d4);
+"></div>
+<div class="bg-gangs" style="
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: radial-gradient(#120048eb, #85002b91);
+background: url(./assets/imgLocales/2uBE0h8.png);opacity: 0.8;background-size: cover;"></div>
+    <img src="./assets/imgLocales/M8VOP3f.png" style="
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    /* mix-blend-mode: hard-light; */
+    opacity: 0.4;
+    width: 176vh;
+">
+    <div class="back-section animate__animated text-white animate__faster">
+        <div class="d-flex align-items-center w-100 h-100 ps-2 pe-2" data-translate="BACK">
+            <i class="fas fa-chevron-left"></i> BACK
+        </div>
+    </div>
+    <div class="app-container gang-creator">
+        <div class="pasos uno activa">
+            <div>
+                <h1 class="title-creator anim-letters" animation="fadeInUp" data-translate="CREATEORG">Create your organization</h1>
+                <p class="p-creator animate__animated scale-in-2 animate__delay-1s animate__faster" animation="zoomIn" data-translate="CREATEORGHELP">Welcome to the Organization Wizard! In this process, we will configure the essential aspects of your new organization.
+                </br>To get started, choose a name and color for your organization, then configure ranges and their permissions.
+                </p>
+            </div>
+            <div class="row animate__animated scale-in-2 animate__delay-2s">
+                <div class="col-12">
+                    <div class="title-gang-container">
+                        <input type="color" class="input-color gang-color" value="#ff0000">
+                        <input type="text" class="input w-100 input-gang-title" data-translate="GANGNAMEHOLDER" placeholder="Insert the name of your organization">
+                    </div>
+                </div>
+                <div class="col-12">
+
+                    <div class="row">
+                        <div class="col-3">
+                            <div class="dark-block">
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <h4 class="bankgothic" data-translate="RANK">Rank</h4>
+                                    <small class="rangos-dispo" data-translate="MAXRANKVALID">(10 AVAILABLE RANKS)</small>
+                                </div>
+                                <div class="rangos-list">
+                                    <div class="rangos-creados">
+
+                                    </div>
+                                    <div class="rango nuevo" onclick="gangFunctions.modalAddRango(1)">
+                                        <div class="icon">
+                                            <i class="lni lni-plus"></i>
+                                        </div>
+                                        <div class="rango-name" data-translate="NEWRANK">
+                                            New rank
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-9">
+                            <div class="dark-block">
+                                <h4 class="bankgothic" data-translate="PERMISSIONS">Permissions</h4>
+                                <div class="zona-permisos">
+
+                                </div>
+
+                            </div>
+                            <div class="button-continuar first">
+                                <button class="btn-action_menu continuar" paso="dos" data-translate="CONTINUE">Continue <i class="lni lni-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- todo traducir -->
+        <div class="pasos dos">  
+            <h1 class="title-creator anim-letters" animation="fadeInUp" data-translate="CHOSETERRY">Choose the place of your territory</h1>
+            <div class="d-flex">
+                <img src="./assets/imgLocales/s2zAo7U.png" id="img-paso2" class="img-fluid animate__animated animate__fadeInLeft animate__delay-1s">
+                <div class="w-100 animate__animated animate__fadeInRight animate__delay-2s">
+                    <div class="dark-block p-5" id="bloque-derecha">
+                        <h2 class="display-6 animate__animated animate__fadeInRight animate__delay-2s" data-translate="PLACENPC">Place the NPC</h2>
+                        <p class="large-text" data-translate="PLACENPCHELP">When you click on <b>Continue</b>, the menu will close, and you can choose the position of the NPC that will represent the center of the territory assigned to your organization.</br></br>Afterward, you can fully customize the appearance of the NPC to best suit your gang.</p>
+                        <div class="button-continuar d-flex justify-content-center">
+                            <button class="btn-action_menu poner-npc animate__animated animate__fadeInRight animate__delay-3s" paso="tres" data-translate="CONTINUE">Continue <i class="lni lni-chevron-right"></i></button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="pasos tres">
+            <div class="cometido">
+
+                <h1 class="title-creator anim-letters w-100 text-center" animation="fadeInUp" data-translate="CHOSESPECIALIZATION">Choose your specialization</h1>
+
+                <div class="row mt-3">
+                    <div class="col-3"></div>
+                    <div class="col-6">
+                        <p class="p-creator animate__animated scale-in-2 animate__delay-1s animate__faster text-center p-2" animation="zoomIn" data-translate="CHOSESPECIALIZATIONHELP">
+                            Choose one of the four objectives to determine your organization's specialization.
+                        </p>
+                        <div class="d-flex w-100 mt-3 gap-4 justify-content-between align-items-center flex-wrap animate__animated scale-in-2 animate__delay-2s animate__faster" lab="weed">
+                            <div class="mercado-item" style='background-image:url("./assets/imgLocales/FNGQjyO.png")' lab="weed" data-translate="WEEDSPECIALIZATION">
+                                SPECIALIZATION IN MARIJUANA
+
+                            </div>
+                            <div class="mercado-item" style="background-image:url('./assets/imgLocales/HI0xZ6r.png')" lab="coke" data-translate="COKESPECIALIZATION">
+                                SPECIALIZATION IN COCAINE
+
+                            </div>
+                            <div class="mercado-item" style="background-image:url('./assets/imgLocales/0jFujSR.png')" lab="meth" data-translate="METASPECIALIZATION">
+                                SPECIALIZATION IN METHAMPHETAMINE
+
+                            </div>
+                            <div class="mercado-item" style="background-image:url('./assets/imgLocales/TcLbzRj.png')" lab="bunker" data-translate="WEAPONSPECIALIZATION">
+                                SPECIALIZATION IN WEAPONS
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-3">
+
+                    </div>
+                </div>
+                <div class="button-continuar d-flex justify-content-center mt-5">
+                    <button class="btn-action_menu ir-finalizar animate__animated animate__zoomIn d-none" paso="tres" data-translate="CONTINUE">Continue <i class="lni lni-chevron-right"></i></button>
+                </div>
+            </div>
+
+        </div>
+        <div class="pasos fin mt-3">
+            <h1 class="title-creator anim-letters w-100 text-center" animation="fadeInUp" data-translate="ORGANIZATIONCREATE">Your organization has been created</h1>
+            <div class="row">
+                <div class="col-3"></div>
+                <div class="col-6 text-center">
+                    <img src="./assets/imgLocales/NugCGmZ.png" class="mb-3 animate__animated animate__fadeInUp anim_titulo" style="width:25vh;animation-delay:0.7s;">
+                    <p class="p-creator animate__animated animate__fadeInUp anim_titulo animate__delay-1s text-center p-5" animation="zoomIn" data-translate="ORGANIZATIONCREATEHELP">
+                        Your organization has been successfully created.</br></br>Click on Finish to access all the management of your business, where you can start recruiting staff,</br>acquiring upgrades, and much more.
+                    </p>
+                </div>
+                <div class="col-3"></div>
+            </div>
+
+            <div class="button-continuar d-flex justify-content-center">
+                <button class="btn-action_menu finalizar-gang animate__animated animate__zoomIn animate__delay-3s" paso="fin" data-translate="FINISH">Finish  <i class="lni lni-chevron-right"></i></button>
+            </div>
+        </div>
+
+    </div>
+    <!-- todo hasta aca -->
+    <div class="app-container gang-home">
+        <div class="scale-in">
+            <div class="d-flex align-items-center justify-content-between">
+                <div class="gang-level-container gang-top-text">
+                    LEVEL <span class="gang-level">0</span>
+                </div>
+
+                <div class="title">
+                    <div class="gang-title animate__animated animate__fadeInUp anim_titulo" style="animation-delay: 0.2s" data-translate="LOADING">LOADING...</div>
+                    <div class="progress-bar animate__animated animate__fadeInUp anim_titulo" style="animation-delay: 0.4s">
+                        <div class="progress-bar-fill" style="width: 0%"></div>
+                        <div class="next-level" data-translate="LEVELONE">LEVEL 1</div>
+                    </div>
+                </div>
+                <div class="d-flex justify-content-end" style="width:30vh;">
+                    <img src="" class="gang-logo">
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-8">
+                    <div class="row mb-4 info-row">
+                        <div class="col-4" style="border-right: .1vh solid #ffffff1f;">
+                            <div class="gang-stat">
+
+                                <h4><img src="./assets/imgLocales/Ptrp8Bo.png"><span data-translate="RANK">RANK</span></h4>
+                                <div class="data capital">-</div>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="gang-stat">
+
+                                <h4><img src="./assets/imgLocales/VRzHpTF.png"><span data-translate="MEMBERS">Members</span></h4>
+                                <div class="data miembros">-</div>
+                            </div>
+                        </div>
+                        <div class="col-4" style="border-left: .1vh solid #ffffff1f;">
+                            <div class="gang-stat">
+
+                                <h4><img src="./assets/imgLocales/souzivj.png"><span data-translate="TERRITORIES">TERRITORIES</span></h4>
+                                <div class="data territorios">-</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12">
+
+                            <div class="row">
+                                <!-- <div class="col-12">
+                                    <div class="divider"></div>
+
+                                </div> -->
+                                <div class="col-4">
+
+                                    <div class="dark-block w-100 members"  style="margin-top:2vh;">
+                                        <div class="dark-title" data-translate="MEMBERS">MEMBERS</div>
+                                        <div class="members-list">
+
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-8">
+                                    <div class="dark-block block-radio">
+                                        <div class="dark-title" data-translate="STADISTICS">STATISTICS</div>
+                                        <div class="gang-estadisticas">
+                                            <div class="mt-4">
+                                                <canvas id="grafica-gang"></canvas>
+                                              </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="right-buttons d-flex">
+                        <div class="secondary-box navigate" app="gang-map">
+                            <i class="lni lni-map-marker"></i>
+                            <div data-translate="TERRITORIES">TERRITORIES</div>
+                        </div>
+                        <div class="secondary-box navigate" app="gang-cameras">
+                            <i class="fa-solid fa-video"></i>
+                            <div data-translate="CAMERAS">CAMERAS</div>
+                        </div>
+                        <div class="secondary-box navigate"  id="documentos"  app="gang-reports">
+                            <i class="lni lni-empty-file"></i>
+                            <div data-translate="DOCUMENTS">DOCUMENTS</div>
+                        </div>
+                        <div class="secondary-box navigate btn-settings" app="gang-settings">
+                            <i class="lni lni-cogs"></i>
+                            <div data-translate ="SETTINGS">SETTINGS</div>
+                        </div>
+                    </div>
+                    <div class="dark-block" style="
+                    margin-left: 3vh;
+                    margin-right: 1vh;
+                ">
+                        <div class="dark-title" data-translate="Activity">Activity</div>
+                        <div style="height:23.5vh; overflow-y:auto;">
+                            <ul class="list-group list-venta-drogas">
+                                <li class="list-group-item">
+                                    <div class="intentos">
+                                        <div class="erroneos">
+                                            <i class="fa-solid fa-skull-crossbones"></i> 0
+
+                                        </div>
+                                        <div class="correctos">
+                                            <i class="fa-solid fa-check"></i> 0
+                                        </div>
+                                    </div>
+
+                                    <div class="item-flex-box-data d-flex flex-column justify-content-between align-items-center w-100 h-100">
+                                        <div class="title mb-1">
+                                            COCAINE
+                                        </div>
+                                        <div class="mb-1">
+                                            <span class="badge badge-acent text-uppercase">NOOB
+                                            </span>
+                                        </div>
+
+                                        <div class="w-100">
+                                            <div class="container-estadistica">
+                                                <div class="e-dato text-start">
+                                                    ACTUAL
+
+                                                </div>
+                                                <div class="e-dato w-100">
+                                                    PROGRESS
+
+                                                </div>
+                                                <div class="e-dato text-end">
+                                                    NEXT
+
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                    </div>
+                                    <div class="container-progreso w-100">
+                                        <div class="bar-progreso" style="width: 30%">
+
+                                        </div>
+                                    </div>
+                                    <div class="container-estadistica mt-1">
+                                        <div class="e-dato">
+
+                                            <div class="n-estadistica text-start">
+                                            NOOB
+                                            </div>
+                                        </div>
+
+                                        <div class="e-dato">
+
+                                            <div class="n-estadistica text-end">
+                                            CAMEL
+                                            </div>
+                                        </div>
+
+
+                                    </div>
+                                </li>
+                                <li class="list-group-item">
+                                    <div class="intentos">
+                                        <div class="erroneos">
+                                            <i class="fa-solid fa-skull-crossbones"></i> 0
+
+                                        </div>
+                                        <div class="correctos">
+                                            <i class="fa-solid fa-check"></i> 0
+                                        </div>
+                                    </div>
+
+                                    <div class="item-flex-box-data d-flex flex-column justify-content-between align-items-center w-100 h-100">
+                                        <div class="title mb-1">
+                                            COCAINE
+                                        </div>
+                                        <div class="mb-1">
+                                            <span class="badge badge-acent text-uppercase">NOOB
+                                            </span>
+                                        </div>
+
+                                        <div class="w-100">
+                                        <div class="container-estadistica">
+                                        <div class="e-dato text-start">
+                                            ACTUAL
+
+                                        </div>
+                                        <div class="e-dato w-100">
+                                            PROGRESS
+
+                                        </div>
+                                        <div class="e-dato text-end">
+                                            NEXT
+
+                                        </div>
+
+
+                                    </div>
+                                    <div class="container-progreso w-100">
+                                        <div class="bar-progreso" style="width: 30%">
+
+                                        </div>
+                                    </div>
+                                    <div class="container-estadistica mt-1">
+                                        <div class="e-dato">
+
+                                            <div class="n-estadistica text-start">
+                                            NOOB
+                                            </div>
+                                        </div>
+
+                                        <div class="e-dato">
+
+                                            <div class="n-estadistica text-end">
+                                            CAMEL
+                                            </div>
+                                        </div>
+
+
+                                    </div>
+                                </li>
+                                <li class="list-group-item">
+                                    <div class="intentos">
+                                        <div class="erroneos">
+                                            <i class="fa-solid fa-skull-crossbones"></i> 0
+
+                                        </div>
+                                        <div class="correctos">
+                                            <i class="fa-solid fa-check"></i> 0
+                                        </div>
+                                    </div>
+
+                                    <div class="item-flex-box-data d-flex flex-column justify-content-between align-items-center w-100 h-100">
+                                        <div class="title mb-1">
+                                            COCAINE
+                                        </div>
+                                        <div class="mb-1">
+                                            <span class="badge badge-acent text-uppercase">NOOB
+                                            </span>
+                                        </div>
+
+                                        <div class="w-100">
+                                        <div class="container-estadistica">
+                                        <div class="e-dato text-start">
+                                            ACTUAL
+
+                                        </div>
+                                        <div class="e-dato w-100">
+                                            PROGRESS
+
+                                        </div>
+                                        <div class="e-dato text-end">
+                                            NEXT
+
+                                        </div>
+
+
+                                    </div>
+                                    <div class="container-progreso w-100">
+                                        <div class="bar-progreso" style="width: 30%">
+
+                                        </div>
+                                    </div>
+                                    <div class="container-estadistica mt-1">
+                                        <div class="e-dato">
+
+                                            <div class="n-estadistica text-start">
+                                            NOOB
+                                            </div>
+                                        </div>
+
+                                        <div class="e-dato">
+
+                                            <div class="n-estadistica text-end">
+                                            CAMEL
+                                            </div>
+                                        </div>
+
+
+                                    </div>
+                                </li>
+
+
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+   <div class="app-container gang-reports">
+        <div class="scale-in">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="section-title">
+                    <div data-translate="DOCUMENTS">Documents</div>
+                </h1>
+                <div class="btn-action_menu" onclick="gangFunctions.newReport()" data-translate="NEWDOC">
+                    New Document
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-3">
+                    <div class="dark-block h-max">
+                        <div class="gang-bg-title" data-translate="DOCLISTS">Documents list</div>
+                        <div class="row m-titles search-box">
+                            <div class="col-10 p-0">
+                                <input data-translate="SEARCHDOCS"
+                                    type="text"
+                                    placeholder="Search documents..."
+                                    class="search-input w-100 input-search-citizen"
+                                />
+                            </div>
+                            <div class="col-2 p-0">
+                                <div
+                                    class="btn btn-search btn-search-citizen w-100"
+                                >
+                                    <i
+                                        class="fas fa-search"
+                                        aria-hidden="true"
+                                    ></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="search-list report-list list-fade">
+                            <div class="citizen-item m-titles text-muted">
+                                <div class="citizen-name text-center" data-translate="NODOCS">
+                                    There are no available documents
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-9">
+                    <div class="dark-block h-max">
+                        <div class="m-titles">
+                            <div class="gang-bg-title" data-translate="DOCSCONT">Document content</div>
+                            <div class="citizen-scroll citizen-ficha">
+                                <div class="d-flex w-100 align-content-start justify-content-around flex-wrap" style="height: 73vh">
+                                    <h1 class="w-100 text-center" data-translate="SELECTDOCINF">
+                                        Select a document to upload your information
+                                    </h1>
+                                    <img src="./img/webp/document.webp">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="app-container gang-settings">
+        <div class="scale-in">
+            <div class="d-flex align-items-center justify-content-between">
+                <h1 class="section-title">
+                    <div data-translate="ORGSET">Organization settings</div>
+                </h1>
+                <div class="d-flex">
+                    <div class="setting-container">
+                        <div class="setting-title" data-translate="ORGLOGO">
+                            Organization logo
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between">
+
+                            <div class="btn btn-action_menu pt-0 pb-0 w-100" onclick="gangFunctions.modalGangLogo()" data-translate="CHANGE">Change</div>
+
+                        </div>
+                    </div>
+                    <div class="setting-container">
+                        <div class="setting-title" data-translate="ORGCOLOR">
+                            Organization Color
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="gang-color"></div>
+                            <div class="btn btn-action_menu pt-0 pb-0 ms-2" id="changeGangColor" onclick="gangFunctions.modalGangColor()" data-translate="CHANGE">Change</div>
+
+                        </div>
+                    </div>
+                    <div class="setting-container">
+                        <div class="setting-title" data-translate="ORGNAME">
+                            Organization Name
+                        </div>
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div class="gang-title">
+
+                            </div>
+                            <div class="btn btn-action_menu pt-0 pb-0" id="changeGangLabel" onclick="gangFunctions.modalGangLabel()" data-translate="CHANGE">Change</div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-6">
+                    <div class="button-settings tab-navigate active" tab="miembros">
+                        <div class="d-flex align-items-center">
+                            <img src="./assets/imgLocales/S1MGVgR.png" class="button-image">
+                            <div class="button-title" data-translate="MEMBERSMANAGE">Members Management</div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-6">
+
+                    <div class="button-settings tab-navigate" tab="rangos">
+                        <div class="d-flex align-items-center">
+                            <img src="./assets/imgLocales/V5pbw6L.png" class="button-image">
+                            <div class="button-title" data-translate="RANKMANAGE">Ranks Management</div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+                <div class="col-12 mt-4">
+                    <div class="setting-tabs">
+                        <div class="tab active miembros">
+                            <div class="row">
+                                <div class="col-6">
+                                    <div class="dark-block w-100 members padding">
+                                        <div class="dark-title" data-translate="MEMBERS">Members</div>
+                                        <div class="members-list">
+
+                                        </div>
+                                        <div class="bottom-bar">
+                                            <small class="text-muted total-members" data-translate="TOTALMEMBERS">TOTAL MEMBERS: 0</small>
+                                            <button class="btn btn-action_menu" onclick="gangFunctions.modalNewMember()" data-translate="ADDMEMBER"><i class="fas fa-plus" aria-hidden="true"></i> Add member</button>
+                                        </div>
+                                    </div>
+
+                                </div>
+                                <div class="col-6">
+
+                                    <div class="dark-block padding">
+                                        <div class="dark-title" data-translate="TERRITORYPOINTS">
+                                            Territory Points
+                                        </div>
+                                        <div class="lista-puntos">
+
+                                        </div>
+                                        <div class="bottom-bar">
+                                            <small class="text-muted total-territories"></small>
+                                            <button class="btn btn-action_menu" onclick="gangFunctions.modalAddPoints()" data-translate="ADDPOINT"><i class="fas fa-plus" aria-hidden="true"></i> Add point</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tab rangos">
+                            <div class="row">
+                                <div class="col-3">
+                                    <div class="dark-block">
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <h4 class="bankgothic" data-translate="RANK">Ranks</h4>
+                                            <small class="rangos-dispo" data-translate="MAXRANKVALID">(10 AVAILABLE RANKS)</small>
+                                        </div>
+                                        <div class="rangos-list">
+                                            <div class="rangos-creados">
+
+                                            </div>
+                                            <div class="rango nuevo" onclick="gangFunctions.modalAddRango(0)">
+                                                <div class="icon">
+                                                    <i class="lni lni-plus"></i>
+                                                </div>
+                                                <div class="rango-name" data-translate="NEWRANK"="">
+                                                    New rank
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-9">
+                                    <div class="dark-block">
+                                        <h4 class="bankgothic" data-translate="PERMISSIONS">Permissions</h4>
+
+                                        <div class="zona-permisos">
+                                            <!-- <div class="permisos-tab activa" rango="jaja">
+                                                <div class="permiso">
+                                                    <div class="permiso-info">
+                                                        <div class="permiso-title">Acceso Total</div>
+                                                        <div class="permiso-description">Permite a los miembros de este rango acceder y gestionar todas las funciones.</div>
+                                                    </div>
+                                                    <div class="check">
+                                                        <label class="switch">
+                                                            <input type="checkbox" class="check-dispo boss" permiso="boss">
+                                                            <span class="slider-check round"></span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                <div class="permiso">
+                                                    <div class="permiso-info">
+                                                        <div class="permiso-title">Abrir almacén</div>
+                                                        <div class="permiso-description">Permite a los miembros acceder al inventario de la organización.</div>
+                                                    </div>
+                                                    <div class="check">
+                                                        <label class="switch">
+                                                            <input type="checkbox" class="check-dispo inventory" permiso="inventory">
+                                                            <span class="slider-check round"></span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                <div class="permiso">
+                                                    <div class="permiso-info">
+                                                        <div class="permiso-title">Gestionar miembros y rangos de la organización</div>
+                                                        <div class="permiso-description">Permite a los miembros contratar o despedir miembros y asignarle rangos.</div>
+                                                    </div>
+                                                    <div class="check">
+                                                        <label class="switch">
+                                                            <input type="checkbox" class="check-dispo members" permiso="members">
+                                                            <span class="slider-check round"></span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                <div class="permiso">
+                                                    <div class="permiso-info">
+                                                        <div class="permiso-title">Gestionar los puntos de la organización</div>
+                                                        <div class="permiso-description">Permite a los miembros de este rango gestionar y mover los puntos de la organización.</div>
+                                                    </div>
+                                                    <div class="check">
+                                                        <label class="switch">
+                                                            <input type="checkbox" class="check-dispo build" permiso="build">
+                                                            <span class="slider-check round"></span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                <div class="permiso">
+                                                    <div class="permiso-info">
+                                                        <div class="permiso-title">Acceso al menú rápido de organización</div>
+                                                        <div class="permiso-description">Permite a los miembros de este rango acceder al menú rápido de la organización.</div>
+                                                    </div>
+                                                    <div class="check">
+                                                        <label class="switch">
+                                                            <input type="checkbox" class="check-dispo menu" permiso="menu">
+                                                            <span class="slider-check round"></span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                <div class="permiso">
+                                                    <div class="permiso-info">
+                                                        <div class="permiso-title">Solicitud de robos</div>
+                                                        <div class="permiso-description">Permite a los miembros de este rango solicitar robos.</div>
+                                                    </div>
+                                                    <div class="check">
+                                                        <label class="switch">
+                                                            <input type="checkbox" class="check-dispo robs" permiso="robs">
+                                                            <span class="slider-check round"></span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+
+                                                <div class="permiso">
+                                                    <div class="permiso-info">
+                                                        <div class="permiso-title">Control de NPC</div>
+                                                        <div class="permiso-description">Permite a los miembros de este rango controlar las acciones de los NPC de la organización.</div>
+                                                    </div>
+                                                    <div class="check">
+                                                        <label class="switch">
+                                                            <input type="checkbox" class="check-dispo npcs" permiso="npcs">
+                                                            <span class="slider-check round"></span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+
+                                                <div class="permiso">
+                                                    <div class="permiso-info">
+                                                        <div class="permiso-title">Solicitud de vehículos</div>
+                                                        <div class="permiso-description">Permite a los miembros de este rango solicitar la importación de vehículos para la organización.</div>
+                                                    </div>
+                                                    <div class="check">
+                                                        <label class="switch">
+                                                            <input type="checkbox" class="check-dispo vehicles" permiso="vehicles">
+                                                            <span class="slider-check round"></span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                <div class="permiso">
+                                                    <div class="permiso-info">
+                                                        <div class="permiso-title">Acceder a la Radio</div>
+                                                        <div class="permiso-description">Permite a los miembros de este rango acceder a la radio de la organización.</div>
+                                                    </div>
+                                                    <div class="check">
+                                                        <label class="switch">
+                                                            <input type="checkbox" class="check-dispo radio" permiso="radio">
+                                                            <span class="slider-check round"></span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                <div class="permiso">
+                                                    <div class="permiso-info">
+                                                        <div class="permiso-title">Acceso al garaje</div>
+                                                        <div class="permiso-description">Permite a los miembros de este rango acceder al garaje de la organización.</div>
+                                                    </div>
+                                                    <div class="check">
+                                                        <label class="switch">
+                                                            <input type="checkbox" class="check-dispo garaje" permiso="garaje">
+                                                            <span class="slider-check round"></span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                                <div class="permiso">
+                                                    <div class="permiso-info">
+                                                        <div class="permiso-title">Acceso a la caja fuerte</div>
+                                                        <div class="permiso-description">Permite a los miembros de este rango acceder a la caja fuerte y administrar el dinero.</div>
+                                                    </div>
+                                                    <div class="check">
+                                                        <label class="switch">
+                                                            <input type="checkbox" class="check-dispo garaje" permiso="safebox">
+                                                            <span class="slider-check round"></span>
+                                                        </label>
+                                                    </div>
+                                                </div>
+                                            </div> -->
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <div class="app-container gang-activity">
+        <div class="scale-in">
+            <h1 class="section-title animate__animated animate__fadeInUp anim_titulo">
+                <div>Organization Activity</div>
+            </h1>
+            <div class="row">
+                <div class="col-8 mt-4">
+
+
+                    <div class="dark-block w-100">
+                        <div class="dark-title">Stadistics</div>
+                        <div class="estadisticas-list list-fade">
+
+                            <!-- <div class="col-4">
+                                <div class="item-flex-box flex-column text-center justify-content-between me-0 position-relative">
+                                    <div class="intentos">
+                                        <div class="erroneos">
+                                            <i class="fa-solid fa-skull-crossbones"></i> 4
+                                        </div>
+                                        <div class="correctos">
+                                            <i class="fa-solid fa-check"></i> 14
+                                        </div>
+                                    </div>
+
+                                    <div class="item-flex-box-data justify-content-between w-100">
+                                        <div class="title mt-2 mb-1">
+                                            Título Misión
+                                        </div>
+                                        <div class="mb-3">
+                                            <span class="badge badge-acent">NOOB</span>
+                                        </div>
+
+                                        <div class="container-estadistica">
+                                            <div class="e-dato">
+                                                ACTUAL
+
+                                            </div>
+                                            <div class="e-dato w-100">
+                                                PROGRESS
+
+                                            </div>
+                                            <div class="e-dato">
+                                                NEXT
+
+                                            </div>
+
+
+                                        </div>
+                                        <div class="container-progreso">
+                                            <div class="bar-progreso">
+
+                                            </div>
+                                        </div>
+                                        <div class="container-estadistica mt-2">
+                                            <div class="e-dato">
+
+                                                <div class="n-estadistica text-start">
+                                                    Novato
+                                                </div>
+                                            </div>
+
+                                            <div class="e-dato">
+
+                                                <div class="n-estadistica text-end">
+                                                    Experimentado
+                                                </div>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div> -->
+
+
+
+
+                        </div>
+                    </div>
+                </div>
+                <div class="col-4 mt-4">
+                    <div class="dark-block w-100 solicitudes">
+
+                        <h3 class="bankgothic">Hit requested</h3>
+                        <div class="d-flex justify-content-between text-uppercase">
+                            <div class="status-soliticud">
+                                You have not currently requested to perform any hits.
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="slider-container">
+                        <div class="swiper slider-misiones">
+                            <div class="swiper-wrapper">
+
+
+                            </div>
+                            <div class="swiper-button-next"></div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+
+                    </div>
+
+                    <div class="dark-block w-100">
+                        <div class="dark-title">Minor Robbery</div>
+
+                        <div class="atracos-list">
+                            <div class="item-flex-box justify-content-between">
+                                <img src="./assets/imgLocales/Tf5Tuun.png" class="car-icon">
+                                <div class="item-flex-box-data d-flex justify-content-between w-100">
+                                    <div class="title">
+                                        Peluquerías
+                                    </div>
+                                    <div class="mission-level text-success">
+                                        DISPONIBLE
+                                    </div>
+                                </div>
+
+                            </div>
+                            <div class="item-flex-box justify-content-between bloqueado">
+                                <img src="./assets/imgLocales/Tf5Tuun.png" class="car-icon">
+                                <div class="item-flex-box-data d-flex justify-content-between w-100">
+                                    <div class="title">
+                                        Peluquerías
+                                    </div>
+                                    <div class="mission-level">
+                                        LEVEL 2
+                                    </div>
+                                </div>
+
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="app-container gang-map">
+        <div class="scale-in">
+            <h1 class="section-title">
+                <div data-translate="TERRITORIES">Territories</div>
+            </h1>
+            <div class="row mt-4">
+                <div class="col-9">
+                    <div class="zona-mapa">
+                        <div id="mapTerritorios" class="map"></div>
+                        <div class="info-mapa"></div>
+                    </div>
+                </div>
+                 <div class="col-3">
+                    <div class="dark-block w-100" style="margin-bottom:2vh;">
+                        <div class="dark-title" data-translate="CONTERRITORY"="">Conquered Territories</div>
+                        <div class="territorios-conquistados"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="app-container gang-vehicles">
+        <div class="scale-in">
+            <h1 class="section-title">
+                <div>Vehicle access</div>
+            </h1>
+            <div class="row mt-4">
+                <div class="col-8">
+                    <div class="slider-container">
+                        <div class="swiper mySwiper">
+                            <div class="swiper-wrapper">
+                                <div
+                                    class="swiper-slide"
+                                    data-swiper-autoplay="2000"
+                                >
+                                    <div
+                                        class="slider-mission"
+                                        style="
+                                            background: url(https://cdn.mos.cms.futurecdn.net/Jrd32uBmYw9E36JYBXUgYE.jpg);
+                                        "
+                                    >
+                                        <div class="mission-level-to">
+                                            LEVEL
+                                            <span class="mission-level-number"
+                                                >2</span
+                                            >
+                                        </div>
+                                        <div class="slider-info">
+                                            <div class="mission-data">
+                                                <div class="slider-title">
+                                                    Pegassi Ignus
+                                                </div>
+                                                <div class="slider-description">
+                                                    80.000$
+                                                </div>
+                                            </div>
+                                            <div class="mission-action d-flex">
+                                                <button class="btn btn-success">
+                                                    REQUEST
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div
+                                        class="slider-mission bloqueada"
+                                        style="
+                                            background: url(./assets/imgLocales/jltukDo.png);
+                                        "
+                                    >
+                                        <div class="mission-level-to">
+                                            LEVEL
+                                            <span class="mission-level-number"
+                                                >10</span
+                                            >
+                                        </div>
+                                        <div class="slider-info">
+                                            <div class="mission-data">
+                                                <div class="slider-title">
+                                                    MISSION 2
+                                                </div>
+                                                <div class="slider-description">
+                                                    Descripción de la misión
+                                                </div>
+                                            </div>
+                                            <div
+                                                class="mission-action d-flex"
+                                            ></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-button-next"></div>
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-4">
+                    <div class="dark-block w-100 vehicles">
+                        <div class="dark-title">Vehículos disponibles</div>
+                        <div class="vehicles-list">
+                            <div class="item-flex-box justify-content-between">
+                                <img src="./assets/imgLocales/oZrHoyt.png" class="car-icon">
+                                <div class="item-flex-box-data w-100">
+                                    <div class="title">
+                                        Zentorno
+                                    </div>
+
+                                    <div class="description badge-acent">
+                                        1234AQB
+                                    </div>
+
+                                </div>
+                                <button class="btn-action_menu"><i class="fas fa-hand-holding-usd"></i></button>
+                            </div>
+                            <div class="item-flex-box justify-content-between">
+                                <img src="./assets/imgLocales/oZrHoyt.png" class="car-icon">
+                                <div class="item-flex-box-data w-100">
+                                    <div class="title">
+                                        Zentorno
+                                    </div>
+
+                                    <div class="description badge-acent">
+                                        1234AQB
+                                    </div>
+
+                                </div>
+                                <button class="btn-action_menu"><i class="fas fa-hand-holding-usd"></i></button>
+                            </div>
+                            <div class="item-flex-box justify-content-between">
+                                <img src="./assets/imgLocales/oZrHoyt.png" class="car-icon">
+                                <div class="item-flex-box-data w-100">
+                                    <div class="title">
+                                        Zentorno
+                                    </div>
+
+                                    <div class="description badge-acent">
+                                        1234AQB
+                                    </div>
+
+                                </div>
+                                <button class="btn-action_menu"><i class="fas fa-hand-holding-usd"></i></button>
+                            </div>
+                            <div class="item-flex-box justify-content-between">
+                                <img src="./assets/imgLocales/oZrHoyt.png" class="car-icon">
+                                <div class="item-flex-box-data w-100">
+                                    <div class="title">
+                                        Zentorno
+                                    </div>
+
+                                    <div class="description badge-acent">
+                                        1234AQB
+                                    </div>
+
+                                </div>
+                                <button class="btn-action_menu"><i class="fas fa-hand-holding-usd"></i></button>
+                            </div>
+                            <div class="item-flex-box justify-content-between">
+                                <img src="./assets/imgLocales/oZrHoyt.png" class="car-icon">
+                                <div class="item-flex-box-data w-100">
+                                    <div class="title">
+                                        Zentorno
+                                    </div>
+
+                                    <div class="description badge-acent">
+                                        1234AQB
+                                    </div>
+
+                                </div>
+                                <button class="btn-action_menu"><i class="fas fa-hand-holding-usd"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dark-block w-100 garages">
+                        <div class="dark-title">Garajes</div>
+                        <div class="garages-list">
+                            <div
+                                class="item-flex-box justify-content-between"
+                            >
+                                <img
+                                    src="./assets/imgLocales/3NvxEqR.png"
+                                    class="car-icon"
+                                />
+                                <div class="item-flex-box-data w-100">
+                                    <div class="title">
+                                        Mike Nabosky
+                                    </div>
+                                    <!-- <button class="btn-action_menu btn-sm">Solicitar a grua</button> -->
+                                    <div
+                                        class="description badge-acent"
+                                    >
+                                        Capo
+                                    </div>
+                                </div>
+                                <button class="btn-action_menu">
+                                    <i class="fas fa-user-cog"></i>
+                                </button>
+                            </div>
+                            <div
+                                class="item-flex-box justify-content-between"
+                            >
+                                <img
+                                    src="./assets/imgLocales/3NvxEqR.png"
+                                    class="car-icon"
+                                />
+                                <div class="item-flex-box-data w-100">
+                                    <div class="title">
+                                        Mike Nabosky
+                                    </div>
+                                    <!-- <button class="btn-action_menu btn-sm">Solicitar a grua</button> -->
+                                    <div
+                                        class="description badge-acent"
+                                    >
+                                        Capo
+                                    </div>
+                                </div>
+                                <button class="btn-action_menu">
+                                    <i class="fas fa-user-cog"></i>
+                                </button>
+                            </div>
+                            <div
+                                class="item-flex-box justify-content-between"
+                            >
+                                <img
+                                    src="./assets/imgLocales/3NvxEqR.png"
+                                    class="car-icon"
+                                />
+                                <div class="item-flex-box-data w-100">
+                                    <div class="title">
+                                        Mike Nabosky
+                                    </div>
+                                    <!-- <button class="btn-action_menu btn-sm">Solicitar a grua</button> -->
+                                    <div
+                                        class="description badge-acent"
+                                    >
+                                        Capo
+                                    </div>
+                                </div>
+                                <button class="btn-action_menu">
+                                    <i class="fas fa-user-cog"></i>
+                                </button>
+                            </div>
+                            <div
+                                class="item-flex-box justify-content-between"
+                            >
+                                <img
+                                    src="./assets/imgLocales/3NvxEqR.png"
+                                    class="car-icon"
+                                />
+                                <div class="item-flex-box-data w-100">
+                                    <div class="title">
+                                        Mike Nabosky
+                                    </div>
+                                    <!-- <button class="btn-action_menu btn-sm">Solicitar a grua</button> -->
+                                    <div
+                                        class="description badge-acent"
+                                    >
+                                        Capo
+                                    </div>
+                                </div>
+                                <button class="btn-action_menu">
+                                    <i class="fas fa-user-cog"></i>
+                                </button>
+                            </div>
+                            <div
+                                class="item-flex-box justify-content-between"
+                            >
+                                <img
+                                    src="./assets/imgLocales/3NvxEqR.png"
+                                    class="car-icon"
+                                />
+                                <div class="item-flex-box-data w-100">
+                                    <div class="title">
+                                        Mike Nabosky
+                                    </div>
+                                    <!-- <button class="btn-action_menu btn-sm">Solicitar a grua</button> -->
+                                    <div
+                                        class="description badge-acent"
+                                    >
+                                        Capo
+                                    </div>
+                                </div>
+                                <button class="btn-action_menu">
+                                    <i class="fas fa-user-cog"></i>
+                                </button>
+                            </div>
+                            <div
+                                class="item-flex-box justify-content-between"
+                            >
+                                <img
+                                    src="./assets/imgLocales/3NvxEqR.png"
+                                    class="car-icon"
+                                />
+                                <div class="item-flex-box-data w-100">
+                                    <div class="title">
+                                        Mike Nabosky
+                                    </div>
+                                    <!-- <button class="btn-action_menu btn-sm">Solicitar a grua</button> -->
+                                    <div
+                                        class="description badge-acent"
+                                    >
+                                        Capo
+                                    </div>
+                                </div>
+                                <button class="btn-action_menu">
+                                    <i class="fas fa-user-cog"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="app-container gang-cameras">
+        <div class="scale-in">
+            <div class="d-flex justify-content-between align-items-center">
+                <h1 class="section-title">
+                    <div data-translate="SECURITYCAMERAS">SECURITY CAMERAS</div>
+                </h1>
+
+            </div>
+            <div class="row mt-4">
+                <div class="d-flex flex-camaras-gang">
+
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="informe-view w-100 h-100">
+        <div
+            class="d-flex align-items-center justify-content-center scale-in h-100">
+            <img src="" />
+        </div>
+    </div>
+</div>
+
+<script type="text/javascript">
+    // var swiper = new Swiper(".mySwiper", {
+    //     autoplay: {
+    //         delay: 2500,
+    //         disableOnInteraction: false,
+    //     },
+    //     pagination: {
+    //         el: ".swiper-pagination",
+    //         type: "progressbar",
+    //     },
+
+    //     navigation: {
+    //         nextEl: ".swiper-button-next",
+    //         prevEl: ".swiper-button-prev",
+    //     },
+    //     effect: "coverflow",
+    //     coverflowEffect: {
+    //         rotate: 50,
+    //         stretch: 0,
+    //         depth: 100,
+    //         modifier: 1,
+    //         slideShadows: true,
+    //     },
+    // });
+
+
+
+    // var swiperMissions = new Swiper(".slider-armas", {
+    //     autoplay: {
+    //         delay: 2500,
+    //         disableOnInteraction: false,
+    //     },
+    //     pagination: {
+    //         el: ".swiper-pagination",
+    //         type: "progressbar",
+    //     },
+
+    //     navigation: {
+    //         nextEl: ".swiper-button-next",
+    //         prevEl: ".swiper-button-prev",
+    //     },
+    //     effect: "coverflow",
+    //     coverflowEffect: {
+    //         rotate: 50,
+    //         stretch: 0,
+    //         depth: 100,
+    //         modifier: 1,
+    //         slideShadows: true,
+    //     },
+    // });
+
+
+
+    //Recorre cada letra del contenido de la clase .anim-letters y las introduce una a una en un <span> pero añadiendo un animation-delay de 0.1s más por cada letra
+    $(".anim-letters").each(function () {
+        var $this = $(this);
+        const classAnim = $(this).attr('animation');
+        $this.html(
+            $this
+                .text()
+                .replace(/([^\x00-\x80]|\w)/g, "<div style='display:inline-block;' class='letter animate__faster animate__animated animate__"+classAnim+"'>$&</div>")
+        );
+        $this.find(".letter").each(function (i) {
+            $(this).css("animation-delay", 0.1 * i + "s");
+        });
+    });
+
+
+
+
+</script>

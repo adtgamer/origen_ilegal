@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        <style>
+            html, body {
+                margin: 0;
+                padding: 0;
+                background-color: transparent;
+                overflow: hidden;
+            }
+
+            img {
+                background-color: transparent;
+                overflow: hidden;
+                opacity: 0.3;
+            }
+        </style>
+    </head>
+    <body>
+        <img id="graffiti" width="512" height="512">
+        <script>
+            window.addEventListener('message', function($event) {
+                document.getElementById('graffiti').src = event.data.image;
+            });
+        </script>
+    </body>
+</html>
